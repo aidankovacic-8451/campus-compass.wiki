@@ -1,9 +1,11 @@
 # CampusCompass Campus Administrator Basics
 ## Accessing the Web Portal
-First, access www.campuscompass.com (NOT A REAL URL). Input the credentials given to you by the CampusCompass team. 
+First, access www.campuscompass.com (NOT A REAL URL). Click on "Campus Administrator Login". Input the credentials given to you by the CampusCompass team. 
 You will then be prompted to change your password from the one given by our team to one of your choosing.
 
 ![Screenshot 2023-07-16 at 2 55 05 PM](https://github.com/aid-kov/campus-compass/assets/95648995/399dd145-7396-4ed1-8b10-e57bcb7c96ad)
+
+![Screenshot 2023-07-16 at 3 24 27 PM](https://github.com/aid-kov/campus-compass/assets/95648995/69a43a52-4e7a-47d8-adbc-dd6686585f82)
 
 Once you have reached this point, there are a few things you can choose to do, explained below:
 
@@ -46,7 +48,7 @@ These can be placed by clicking on their node type in the editor, clicking the d
 Once you are done placing your nodes, click "save". CampusCompass will generate the hallway nodes required to connect each of the classrooms and display them to you asking for your approval. If it did not generate correctly, click "regenerate" or "edit manually". Otherwise, click "Approve". This will enter your building into the CampusCompass system, making the building available to users. 
 
 ## Editing a building
-To edit a building, simply click on the "Edit a Building Schematic" button on the main dashboard and select the building you wish to edit. You will be entered into the same editor as if you were creating a building, but with some nodes already existing.
+To edit a building, simply click on the "Edit a Building Schematic" button on the main dashboard and select the building you wish to edit. You will be entered into the same editor as if you were creating a building, but with your current nodes being shown.
 
 ## Unpublishing a building
 Sometimes there can be a critical error in building labelling or generation, or a building may no longer be in operation. To un-publish a building, simply open "Edit a building schematic" and click "Unpublish" in the top right corner of the editor and click "I'm sure" in the dialog window that appears.

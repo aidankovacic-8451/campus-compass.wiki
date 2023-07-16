@@ -1,1 +1,1 @@
-Welcome to the campus-compass wiki!
+Welcome to the CampusCompass wiki!

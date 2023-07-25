@@ -1,16 +1,16 @@
-# **How do I use the CampusCompass?**
-CampusCompass is just like any other app that you have on your phone. Simply download the app from the app store, open it, and then follow the intuitive design of our application! If you need more help understanding how to use the app, check out our [User Tutorial](https://www.youtube.com/watch?v=YUCaw8GMZ44&t=22s)!
+# **Q: How do I use the CampusCompass?**
+A: CampusCompass is just like any other app that you have on your phone. Simply download the app from the app store, open it, and then follow the intuitive design of our application! If you need more help understanding how to use the app, check out our [User Tutorial](https://www.youtube.com/watch?v=YUCaw8GMZ44&t=22s)!
 
-# **Q: What does CampusCompass do?**
+## **Q: What does CampusCompass do?**
 A: CampusCompass enables users to select their college campus, buildings, and specific locations within the campus for navigation purposes. It helps users find their way to and from different places within the campus buildings efficiently.
 
-#**Q: How do I select my college campus?**
+###**Q: How do I select my college campus?**
 A: To choose your college campus, open the app. On the home page you will tap the "Find Your Building" button and you will be presented with a list of schools that have been integrated into our app. You will be able to select your college from the list presented.
 
-#**Q: Can I add multiple college campuses?**
+####**Q: Can I add multiple college campuses?**
 A: The app currently supports selecting one college campus at a time. You can switch between campuses by changing your selection as you search for a route.
 
-#**Q: How can I add a building or location to my favorites for quick access?**
+#####**Q: How can I add a building or location to my favorites for quick access?**
 A: CampusCompass does not provide the ability to save your routes or create favorites, as we try our best to minimize complications with user privacy. Our user interface is consequently very simple and intuitive.
 
 Q: Is there a search feature to find buildings or locations within the campus?

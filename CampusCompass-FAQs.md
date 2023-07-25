@@ -1,38 +1,66 @@
-# **Q: How do I use CampusCompass?**
+# Frequently Asked Questions
+**Q: How do I use CampusCompass?**
+
+
 A: CampusCompass is just like any other app that you have on your phone. Simply download the app from the app store, open it, and then follow the intuitive design of our application! If you need more help understanding how to use the app, check out our [User Tutorial](https://www.youtube.com/watch?v=YUCaw8GMZ44&t=22s)!
 
-## **Q: What does CampusCompass do?**
+**Q: What does CampusCompass do?**
+
+
 A: CampusCompass enables users to select their college campus, buildings, and specific locations within the campus for navigation purposes. It helps users find their way to and from different places within the campus buildings efficiently.
 
-###**Q: How do I select my college campus?**
+
+**Q: How do I select my college campus?**
+
+
 A: To choose your college campus, open the app. On the home page you will tap the "Find Your Building" button and you will be presented with a list of schools that have been integrated into our app. You will be able to select your college from the list presented.
 
-####**Q: Can I add multiple college campuses?**
+**Q: Can I add multiple college campuses?**
+
+
 A: The app currently supports selecting one college campus at a time. You can switch between campuses by changing your selection as you search for a route.
 
-#####**Q: How can I add a building or location to my favorites for quick access?**
+**Q: How can I add a building or location to my favorites for quick access?**
+
+
 A: CampusCompass does not provide the ability to save your routes or create favorites, as we try our best to minimize complications with user privacy. Our user interface is consequently very simple and intuitive.
 
-Q: Is there a search feature to find buildings or locations within the campus?
-A: Yes, the app includes a search bar where you can enter the name of the building or location you want to navigate to. It will display relevant results, making it easier to find your destination.
+**Q: Is there a search feature to find buildings or locations within the campus?**
 
-Q: Can I get turn-by-turn directions to a building from my current location?
-A: Absolutely! Once you select a building or location, you can request turn-by-turn directions from your current location to that destination. The app will provide you with step-by-step navigation instructions.
 
-Q: Does the app support indoor navigation within buildings?
-A: The app primarily focuses on outdoor navigation between buildings and locations within the campus. However, it may include some indoor maps for specific buildings where available.
+A: Similar to the college campus, all buildings and locations are all user-dependent. The user is able to make a new selection for each college, building, starting location and destination each time that they look for a route.
 
-Q: How accurate is the navigation feature?
-A: The app utilizes GPS and other location-based technologies to provide accurate navigation. However, the actual accuracy may vary depending on your device's hardware and signal availability.
+**Q: Can I get turn-by-turn directions to a classroom from my starting location?**
 
-Q: Can I use the app offline?
-A: The app requires an internet connection to load maps and location data. However, once you load the map for a particular campus, it remains cached, allowing you to access it partially offline.
 
-Q: How frequently is the location data updated?
-A: The app relies on up-to-date map data and campus information. The data is periodically updated to ensure accuracy and include any changes to the campus layout or locations.
+A: Absolutely! Once you select your college, building, starting location and destination, you can request turn-by-turn directions from your starting location to that destination. The app will provide you with step-by-step navigation instructions.
 
-Q: Is the app accessible to people with disabilities?
-A: We strive to make our app accessible to all users, including those with disabilities. The app may support features such as VoiceOver for visually impaired users and other accessibility features on iOS devices.
+**Q: Does the app support outdoor navigation on a college campus?**
 
-Q: Can I provide feedback or report issues with campus information?
-A: Yes, we welcome user feedback and reports. There will be an option in the app to submit feedback or report any issues related to the campus information for improvements and updates.
+
+A: The app exclusively focuses on indoor navigation within buildings on college campuses.
+
+**Q: How accurate is the navigation feature?**
+
+
+A: The app utilizes a routing system that takes relies on accurate data inputted from campus administrators, so as long as the data entered by the administrator is correct, then the route will be accurate.
+
+**Q: Can I use the app offline?**
+
+
+A: The app requires an internet connection to load lists and college data in order to generate accurate routes.
+
+**Q: How frequently is the location data updated?**
+
+
+A: The app relies on up-to-date building data and campus information. The data is loaded by the campus administrator, who should load the data upon initial integration of the campus into the app's databases. The campus administrator is also responsible for maintaining the building and campus data.
+
+**Q: Is the app accessible to people with disabilities?**
+
+
+A: We strive to make our app accessible to all users, including those with disabilities. The app supports generating routes for those who request Accessibility Mode, which strives to create routes that primarily avoids stairs. The app does not support VoiceOver.
+
+**Q: Can I provide feedback or report issues with campus information?**
+
+
+A: Yes, we welcome user feedback and reports. There is a text entry box on the Settings Screen on the app that allows users to submit comments, questions, feedback, submit bug reports, etc.
